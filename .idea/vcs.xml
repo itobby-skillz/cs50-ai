@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/00_Search/TicTacToe" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/01_Knowledge/Knights" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/01_Knowledge/Minesweeper" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/02_Uncertainty/PageRank" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/03_Optimization/Crossword" vcs="Git" />
+  </component>
+</project>
